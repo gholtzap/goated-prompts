@@ -2,14 +2,14 @@
 
 https://x.com/julia_rosenberg/status/2128238922417557967
 
-The four development prompts from the episode, packaged as agent skills. Each one runs only when you call it.
+The four development prompts from the episode, word for word, packaged as agent skills. Each one runs only when you call it.
 
-| Skill | What it does |
+| Skill | Prompt |
 | --- | --- |
-| `simplify-diff` | Reviews the current diff and removes code: overdefensive checks, overly general functions, one-time helpers, and low-value tests. Says so if there is nothing to cut. |
-| `incremental-commits` | Splits the current work into a stack of reviewable commits. The final tree stays the same. |
-| `document-api` | Documents the diff as if it were public developer documentation, and makes new names idiomatic for the language. |
-| `handoff-prompt` | Turns the agreed plan into a Markdown prompt for another trusted agent. |
+| `simplify-diff` | Simplification |
+| `incremental-commits` | Incremental commits |
+| `document-api` | API |
+| `handoff-prompt` | Handoffs |
 
 ## Install
 

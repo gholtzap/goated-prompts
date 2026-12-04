@@ -1,16 +1,7 @@
 ---
 name: incremental-commits
-description: Split the current work into a stack of reviewable commits, each shipping one coherent increment. Run only when the user asks.
+description: Mitchell Hashimoto's incremental commits prompt. Break the current work into reviewable incremental commits.
 disable-model-invocation: true
 ---
 
-# Incremental commits
-
-Break the current work into incremental commits that build on each other.
-
-- Avoid commits that are too small to review on their own, and avoid one large commit.
-- Make each commit ship one coherent piece of work that a reviewer can understand by itself.
-- Order the commits so that each one builds and passes its checks where practical.
-- Write each commit message to say what that commit changes and why.
-
-Do not change the final result. The last commit must leave the tree identical to the work you started with. Do not push unless the user asks.
+Break this work down into incremental commits on top of each other. We don't want anything too small, but we don't want one mega commit either. We want to prioritize each commit shipping incremental work that is reviewable.

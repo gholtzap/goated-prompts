@@ -1,20 +1,7 @@
 ---
 name: simplify-diff
-description: Review the current diff for changes that remove code. Cut overdefensive validation, overly general functions, one-time helpers, and low-value tests. Run only when the user asks.
+description: Mitchell Hashimoto's simplification prompt. Look through the current diff for simplification opportunities that result in net less code.
 disable-model-invocation: true
 ---
 
-# Simplify the diff
-
-Review the current diff and look for simplifications that leave less code overall.
-
-Look for:
-
-- Validation that duplicates a check made earlier, or that guards against an error that would already fail clearly downstream.
-- Functions that are more general than their callers need.
-- Small helpers that are used once and read better inline.
-- Tests that are redundant or not valuable enough to keep.
-
-Keep behavior the same. Apply each simplification, then run the checks that cover the changed code.
-
-There may be nothing to simplify. If so, say so and change nothing.
+Now do a pass through this diff and look for any simplification opportunities (result in net less code). We want to avoid overdefensive validations that are already asserted ahead of time or result in acceptable errors downstream. We want to avoid overly generalized functions or small one-time-use helpers. We want to avoid tests that are redundant or not valuable enough. There may be none. If so, just say so.
