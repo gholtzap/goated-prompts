@@ -1,6 +1,8 @@
-# Goated prompts
+# Mitchell Hashimoto's prompts from SMYS S2E1
 
-Four prompts I use during development, packaged as agent skills. Each one runs only when you call it.
+https://x.com/julia_rosenberg/status/2128238922417557967
+
+The four development prompts from the episode, packaged as agent skills. Each one runs only when you call it.
 
 | Skill | What it does |
 | --- | --- |
