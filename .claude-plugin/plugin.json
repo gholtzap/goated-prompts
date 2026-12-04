@@ -1,0 +1,11 @@
+{
+  "name": "goated-prompts",
+  "description": "Four prompts for development as skills: simplify a diff, split work into incremental commits, document an API, and write a handoff prompt.",
+  "version": "1.0.0",
+  "author": {
+    "name": "gholtzap"
+  },
+  "homepage": "https://github.com/gholtzap/goated-prompts",
+  "repository": "https://github.com/gholtzap/goated-prompts",
+  "license": "MIT"
+}

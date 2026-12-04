@@ -1,0 +1,13 @@
+{
+  "name": "goated-prompts",
+  "owner": {
+    "name": "gholtzap"
+  },
+  "plugins": [
+    {
+      "name": "goated-prompts",
+      "source": "./",
+      "description": "Four prompts for development as skills: simplify a diff, split work into incremental commits, document an API, and write a handoff prompt."
+    }
+  ]
+}
